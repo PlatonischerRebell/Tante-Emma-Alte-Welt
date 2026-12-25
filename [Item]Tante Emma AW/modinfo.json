@@ -1,0 +1,50 @@
+{
+  "Version": "1.0.8",
+  "ModID": "PlatonischerRebell-Tante-Emma-Alte-Welt",
+  "ModName": {
+    "English": "Tante Emma Old World",
+    "German": "Tante Emma Alte Welt",
+    "French": "Tante Emma Ancien Monde",
+    "Spanish": "Tante Emma Viejo Mundo",
+    "Italian": "Tante Emma Vecchio Mondo",
+    "Polish": "Tante Emma Stary Świat",
+    "Russian": "Tante Emma Старый Свет",
+    "Chinese": "Tante Emma 旧世界",
+    "Japanese": "Tante Emma 旧世界",
+    "Korean": "Tante Emma 구세계",
+    "Taiwanese": "Tante Emma 舊世界"
+  },
+  "Category": {
+    "English": "Gameplay",
+    "German": "Gameplay",
+    "French": "Gameplay",
+    "Spanish": "Gameplay",
+    "Italian": "Gameplay",
+    "Polish": "Gameplay",
+    "Russian": "Gameplay",
+    "Chinese": "Gameplay",
+    "Japanese": "Gameplay",
+    "Korean": "Gameplay",
+    "Taiwanese": "Gameplay"
+  },
+  "ModAuthor": "PlatonischerRebell",
+  "Creator": "PlatonischerRebell",
+  "Description": {
+    "English": "Aunt Emma, the heart of the shop. A specialist for the guildhouse: +18% productivity and one extra good per cycle on 465 goods. Buyable from Eli Bleakworth for 1,969. Reduces workforce, maintenance and risks by 18% and gives residences in range +9 residents.",
+    "German": "Tante Emma, die gute Seele des Ladens. Spezialistin für die Handelskammer: +18 % Produktivität und eine Zusatzware pro Zyklus auf 465 Waren. Kaufbar bei Eli Bleakworth für 1.969. Senkt Arbeitskraft, Unterhalt und Gefahren um 18 % und gibt Wohnhäusern im Radius +9 Einwohner.",
+    "French": "Tante Emma, l'âme de la boutique. Spécialiste pour la chambre de commerce : +18 % de productivité et une marchandise supplémentaire par cycle sur 465 marchandises. Achetable chez Eli Bleakworth pour 1 969. Réduit la main-d’œuvre, l’entretien et les risques de 18 % et donne +9 habitants aux résidences à portée.",
+    "Spanish": "Tía Emma, el alma de la tienda. Especialista para la cámara de comercio: +18 % de productividad y una mercancía extra por ciclo en 465 mercancías. Se puede comprar a Eli Bleakworth por 1.969. Reduce la mano de obra, el mantenimiento y los riesgos un 18 % y da +9 residentes a las viviendas en el radio.",
+    "Italian": "Zia Emma, l'anima del negozio. Specialista per la camera di commercio: +18% di produttività e una merce extra per ciclo su 465 merci. Acquistabile da Eli Bleakworth a 1.969. Riduce manodopera, manutenzione e rischi del 18% e dà +9 residenti alle abitazioni nel raggio.",
+    "Polish": "Ciocia Emma, dobra dusza sklepu. Specjalistka do izby handlowej: +18% produktywności i jeden dodatkowy towar na cykl dla 465 towarów. Do kupienia u Eliego Bleakwortha za 1 969. Obniża zapotrzebowanie na siłę roboczą, utrzymanie i ryzyka o 18% oraz daje +9 mieszkańców domom w zasięgu.",
+    "Russian": "Тётя Эмма, душа лавки. Специалист для торговой палаты: +18% к производительности и один дополнительный товар за цикл для 465 товаров. Покупается у Илая Бликворта за 1 969. Снижает потребность в рабочей силе, расходы на содержание и риски на 18% и даёт +9 жителей домам в радиусе.",
+    "Chinese": "艾玛婶婶，商店的灵魂。商会专家：108种商品生产率+18%，每周期额外产出一种商品。可在伊莱·布里克沃斯处以1,969购买。 将劳动力、维护和风险降低18%，并为范围内住宅+9居民。",
+    "Japanese": "エマおばさん、お店の心。商工会議所の専門家：108品目の生産性+18%、サイクルごとに商品が1つ追加。イーライ・ブリークワースから1,969で購入可能。 労働力・維持費・リスクを18%下げ、範囲内の住宅に+9住民を与えます。",
+    "Korean": "엠마 아주머니, 상점의 마음. 상공회의소 전문가: 108개 상품 생산성 +18%, 주기마다 상품 1개 추가. 일라이 블리크워스에게서 1,969에 구매 가능. 노동력, 유지비, 위험을 18% 낮추고 범위 내 주택에 +9 주민을 제공합니다.",
+    "Taiwanese": "艾瑪嬸嬸，商店的靈魂。商會專家：108種商品生產率+18%，每週期額外產出一種商品。可在伊萊·布里克沃斯處以1,969購買。 將勞動力、維護和風險降低18%，並為範圍內住宅+9居民。"
+  },
+  "LoadAfterIds": [
+    "*"
+  ],
+  "CreatorName": "PlatonischerRebell",
+  "CreatorContact": "https://platonischerrebell.com"
+}

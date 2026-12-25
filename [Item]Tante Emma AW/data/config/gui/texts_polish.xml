@@ -1,0 +1,8 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>2104701801</GUID>
+      <Text>Tante Emma (Stary Świat)</Text>
+    </Text>
+  </ModOp>
+</ModOps>

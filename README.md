@@ -49,6 +49,8 @@ Always complete: German, English. Complete as well: French, Spanish, Italian, Po
 
 **A heartfelt thank you** to all the modders whose wonderful goods Tante Emma is allowed to sell: [Kurila](https://github.com/kurila), [Taludas](https://github.com/Taludas), [Genshi](https://github.com/Genshi), [Jakob](https://github.com/jakobharder), [Fishboss](https://github.com/fishboss), Fam, [DaLexy](https://github.com/dalexy), [Taubenangriff](https://github.com/taubenangriff), Lordys, [Lion053](https://github.com/lion053), Hackner, Yodel Kindergarten, [DonnyBresko](https://github.com/DonnyBresko), [Hier0nimus](https://github.com/Hier0nimus), Tisogno, [altmarkwilly](https://github.com/altmarkwilly), Flatlex & Finchen, [LoneZHero](https://github.com/LoneZHero), [Builder_HD](https://github.com/Builder-HD), [Kaapriss](https://github.com/kaapriss), Ricky, [muggenstuermer](https://github.com/muggenstuermer), [Drakkam](https://github.com/Drakkam), the New Horizons Team, [Satanoy](https://github.com/Satanoy), AtomicA, [fridhmyr](https://github.com/Fridhmyr), [Spaceium](https://github.com/spaceium), [Natoncy](https://github.com/Natoncy), [leandrodaf](https://github.com/leandrodaf) and Panther. Without your mods, this collection would not be possible!
 
+🖼️ Banner and cover image: created with AI.
+
 Created by **PlatonischerRebell** with the help of **Kapitän Flomo**, his assistant and moderator.
 
 © Peter Maywald (PlatonischerRebell). This mod may not be uploaded elsewhere, redistributed in modified form, or claimed as someone else's work without my permission. Linking to this page is of course welcome.
